@@ -1,24 +1,26 @@
 <!doctype html><html lang="en"><meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Culture Prompt</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <style>
-  body{margin:0;font-family:Helvetica,Arial,sans-serif;background:#fff}
+  body{margin:0;font-family:"Mars Centra",Helvetica,Arial,sans-serif;background:#000099}
   .wrap{padding:20px;background:#F9DD4A;border-radius:16px;box-shadow:0 4px 10px rgba(0,0,0,.1);max-width:520px;margin:24px auto;text-align:center}
   h3{color:#000099;margin:0 0 12px}
   #culturePrompt{font-size:1.1em;color:#000099;font-style:italic;line-height:1.5}
-  button{margin-top:15px;padding:12px 24px;font-size:.95em;background:#00D7B9;color:#000099;font-weight:700;border:0;border-radius:8px;cursor:pointer;transition:transform .1s}
+  button{margin-top:15px;padding:12px 24px;font-size:.95em;background:#00D7B9;color:#000099;font-weight:700;border:0;border-radius:8px;cursor:pointer;transition:transform .1s;display:inline-flex;align-items:center;gap:8px}
   button:active{transform:scale(.98)}
+  .icon{font-size:1.1em}
 </style>
 <div class="wrap">
-  <h3>💡 Culture Prompt</h3>
+  <h3><i class="fa-solid fa-lightbulb icon"></i> Culture Prompt</h3>
   <p id="culturePrompt">Loading your prompt...</p>
-  <button onclick="newPrompt()">🔄 Get Another Prompt</button>
+  <button onclick="newPrompt()"><i class="fa-solid fa-rotate-right icon"></i> Get Another Prompt</button>
 </div>
 <script>
   const prompts=[
     "What’s one small act you saw today that reflected our culture?",
     "How did you help make work easier for someone this week?",
-    "Which company value feels most alive to you right now?",
+    "Which of the Five Principles feels most alive to you right now?",
     "What’s one thing you learned from a colleague recently?",
     "How have you inspired curiosity in your work this week?",
     "What’s one way we can make our culture even stronger?",
